@@ -9,7 +9,7 @@ Feel free to fork the code and do your own adjustments. Of course contributions 
 
 # Changes
 
-**Changes 16th November 2026**
+**Changes 16th November 2026** 
 - Update dependencies 
 - Update from @Component to @Inject annotations (required by latest Maven Plugins)
 - Ensure that "allowIncompleteProjects" is set in all poms (required by maven-install-plugin)
