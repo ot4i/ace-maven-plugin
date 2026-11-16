@@ -23,7 +23,7 @@ import org.apache.maven.plugin.AbstractMojo;
 import org.apache.maven.plugin.BuildPluginManager;
 import org.apache.maven.plugin.MojoExecutionException;
 import org.apache.maven.plugin.MojoFailureException;
-import org.apache.maven.plugins.annotations.Component;
+import javax.inject.Inject;
 import org.apache.maven.plugins.annotations.Mojo;
 import org.apache.maven.plugins.annotations.Parameter;
 import org.apache.maven.project.MavenProject;
@@ -55,7 +55,7 @@ public class PackageaceSrcMojo extends AbstractMojo {
     /**
      * The Maven PluginManager Object
      */
-    @Component
+    @Inject
     protected BuildPluginManager buildPluginManager;
 
     /**

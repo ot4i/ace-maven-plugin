@@ -7,7 +7,7 @@
 	<name>ace-maven-plugin</name>
 	<url>http://maven.apache.org</url>
 	
-	<!-- section 1: general properties --> 
+	<!-- section 1: general properties -->
 	<properties>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<maven.compiler.source>17</maven.compiler.source>
@@ -24,10 +24,10 @@
 			<plugin>
 				<groupId>org.apache.maven.plugins</groupId>
 				<artifactId>maven-compiler-plugin</artifactId>
-				<version>3.15.0</version>
-				<!-- update 26/05/2026:
-					 latest stable version: 3.15.0; released: Feb 1, 2026
-					 previous used version: 3.14.0
+				<version>3.16.0</version>
+				<!-- update:
+					 latest Maven 3.x version: 3.16.0 (4.0.0-beta-x is Maven 4 only - not used)
+					 previous used version: 3.15.0
 				-->
 			</plugin>
 			<plugin>
@@ -86,10 +86,10 @@
 			<plugin>
 				<groupId>org.apache.maven.plugins</groupId>
 				<artifactId>maven-plugin-plugin</artifactId>
-				<version>3.15.1</version>
-				<!-- update 26/02/2025: 
-					 latest stable version: 3.15.1; released: Oct 25, 2026
-					 previous used version: 3.10.2 
+				<version>3.16.0</version>
+				<!-- update:
+					 latest Maven 3.x version: 3.16.0 (4.0.0-beta-x is Maven 4 only - not used)
+					 previous used version: 3.15.1
 				-->
 				<executions>
 					<execution>
@@ -148,10 +148,10 @@
 			<!-- -->
 			<plugin>
 				<artifactId>maven-site-plugin</artifactId>
-				<version>4.0.0-M16</version>
-				<!-- update 26/02/2025: 
-					 latest stable version: 4.0.0-M16; Jul 20, 2024
-					 previous used version: 3.3
+				<version>3.22.0</version>
+				<!-- update:
+					 latest stable Maven 3.x version: 3.22.0 (4.0.0-Mx are milestones for the Maven 4 / Doxia 2 line - not used)
+					 previous used version: 4.0.0-M16
 				-->
 			</plugin>
 		</plugins>
@@ -161,11 +161,12 @@
 				<!-- make sure that the latest maven-dependency-plugin is used --> 
 				<plugin>
 					<artifactId>maven-dependency-plugin</artifactId>
-					<version>3.10</version>
+					<version>3.11.0</version>
 				</plugin>
-				<!-- update 26/05/2026: 
-					latest version: 3.10
-				--> 
+				<!-- update:
+					latest version: 3.11.0
+					previous used version: 3.10
+				-->
 				<!--This plugin's configuration is used to store Eclipse m2e settings 
 					only. It has no influence on the Maven build itself. -->
 				<plugin>
@@ -236,21 +237,21 @@
 		<dependency>
 			<groupId>org.apache.maven</groupId>
 			<artifactId>maven-plugin-api</artifactId>
-			<version>3.9.16</version>
+			<version>3.10.0</version>
 			<scope>provided</scope>
-			<!-- update 27/05/2026:
-			latest stable version: 3.9.16; released: May 18, 2026
-			previous used version: 3.9.9
+			<!-- update:
+			latest Maven 3.x version: 3.10.0 (4.0.0-rc-x is Maven 4 only - not used)
+			previous used version: 3.9.16
 			-->
 		</dependency>
 		<dependency>
 			<!-- annotations are needed only to build the plugin -->
 			<groupId>org.apache.maven.plugin-tools</groupId>
 			<artifactId>maven-plugin-annotations</artifactId>
-			<version>3.15.2</version>
-			<!-- update 23/01/2025: 
-			latest stable version: 3.15.2; released: Oct 24, 2025 
-			previous used version: 3.15.1
+			<version>3.16.0</version>
+			<!-- update:
+			latest Maven 3.x version: 3.16.0 (4.0.0-beta-x is Maven 4 only - not used)
+			previous used version: 3.15.2
 			-->
 			<scope>provided</scope>
 		</dependency>
@@ -268,10 +269,10 @@
 			<!-- used in plugins/ace/utils/ZipUtils.java only -->
 			<groupId>org.apache.ant</groupId>
 			<artifactId>ant</artifactId>
-			<version>1.10.17</version>
-			<!-- update 26/05/2026:
-			latest stable version: 1.10.17; released: Apr 06, 2026
-			previous used version: 1.10.15
+			<version>1.10.18</version>
+			<!-- update:
+			latest stable version: 1.10.18
+			previous used version: 1.10.17
 			-->
 		</dependency>
 		<dependency>
@@ -300,29 +301,29 @@
 		<dependency>
 			<groupId>jakarta.xml.bind</groupId>
 			<artifactId>jakarta.xml.bind-api</artifactId>
-			<version>4.1.0-M1</version>
-			<!-- update 26/05/2026:
-				latest stable version: 4.1.0-M1; released: May, 2026
-				previous used version: 4.0.2
+			<version>4.0.5</version>
+			<!-- update:
+				latest GA version: 4.0.5 (4.1.0-M1 is only a milestone; matches jaxb-runtime 4.0.x)
+				previous used version: 4.1.0-M1
 			-->
 		</dependency>
 		<dependency>
 			<groupId>org.glassfish.jaxb</groupId>
 			<artifactId>jaxb-runtime</artifactId>
-			<version>4.0.8</version>
+			<version>4.0.9</version>
 			<scope>runtime</scope>
-			<!-- update 26/05/2026:
-			     latest stable version: 4.0.8; released: May 06, 2026
-				 previous used version: 3.0.2
+			<!-- update:
+			     latest stable version: 4.0.9
+				 previous used version: 4.0.8
 			-->
 		</dependency>
 		<dependency>
 			<groupId>org.codehaus.mojo</groupId>
 			<artifactId>jaxb2-maven-plugin</artifactId>
-			<version>4.1.0</version>
-			<!-- update 26/05/2026:
-				 latest stable version: 4.1.0; released: Jan 19, 2026
-				 previous used version: 3.2.0  -->
+			<version>4.2.0</version>
+			<!-- update:
+				 latest stable version: 4.2.0
+				 previous used version: 4.1.0  -->
 		</dependency>
 		<!-- https://mvnrepository.com/artifact/commons-io/commons-io -->
 		<dependency>
@@ -338,20 +339,20 @@
 		<dependency>
 		  		<groupId>org.apache.maven</groupId>
 		  		<artifactId>maven-model</artifactId>
-			<version>3.9.16</version>
-		  		<scope>provided</scope>
-			<!-- update 27/05/2026:
-				latest stable version: 3.9.16, released: May 2026
-				previous used version: 3.9.9-->
+			<version>3.10.0</version>
+			 		<scope>provided</scope>
+			<!-- update:
+				latest Maven 3.x version: 3.10.0
+				previous used version: 3.9.16-->
 		</dependency>
 		<dependency>
 		  		<groupId>org.apache.maven</groupId>
 		  		<artifactId>maven-core</artifactId>
-			<version>3.9.16</version>
-		  		<scope>provided</scope>
-			<!-- update 27/05/2026:
-				latest stable version: 3.9.16, released: May 18, 2026
-				previous used version: 3.9.9-->
+			<version>3.10.0</version>
+			 		<scope>provided</scope>
+			<!-- update:
+				latest Maven 3.x version: 3.10.0
+				previous used version: 3.9.16-->
 		</dependency>
 	</dependencies>
 	<reporting>
@@ -360,11 +361,10 @@
 				<!-- required for plugin site generation -->
 				<groupId>org.apache.maven.plugins</groupId>
 				<artifactId>maven-plugin-plugin</artifactId>
-				<version>3.15.2</version>
-				<!-- update 26/05/2026:
-					 latest stable version: 3.15.2; released: October 2026
-					 (no newer stable version available for Maven 3.6.3)
-					 previous used version: 3.15.1
+				<version>3.16.0</version>
+				<!-- update:
+					 latest Maven 3.x version: 3.16.0
+					 previous used version: 3.15.2
 				-->
 			</plugin>
 		</plugins>

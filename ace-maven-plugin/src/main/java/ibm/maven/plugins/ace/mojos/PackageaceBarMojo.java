@@ -23,7 +23,7 @@ import org.apache.maven.execution.MavenSession;
 import org.apache.maven.plugin.BuildPluginManager;
 import org.apache.maven.plugin.MojoExecutionException;
 import org.apache.maven.plugin.MojoFailureException;
-import org.apache.maven.plugins.annotations.Component;
+import javax.inject.Inject;
 import org.apache.maven.plugins.annotations.Mojo;
 import org.apache.maven.plugins.annotations.Parameter;
 import org.apache.maven.project.MavenProject;
@@ -85,7 +85,7 @@ public class PackageaceBarMojo extends CreateBarMojo {
 	/**
 	 * The Maven PluginManager Object
 	 */
-	@Component
+	@Inject
 	protected BuildPluginManager buildPluginManager;
 
 	@Override

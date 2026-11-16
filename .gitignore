@@ -5,3 +5,4 @@ bin
 .travis.yml
 .settings
 
+ace-maven-plugin/src/main/java/ibm/maven/plugins/ace/mojos/CreateBarMojo.java

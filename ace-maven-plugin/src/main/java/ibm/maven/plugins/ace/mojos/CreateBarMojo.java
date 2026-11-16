@@ -16,12 +16,12 @@ import org.apache.maven.plugin.AbstractMojo;
 import org.apache.maven.plugin.BuildPluginManager;
 import org.apache.maven.plugin.MojoExecutionException;
 import org.apache.maven.plugin.MojoFailureException;
-import org.apache.maven.plugins.annotations.Component;
+import javax.inject.Inject;
 import org.apache.maven.plugins.annotations.LifecyclePhase;
 import org.apache.maven.plugins.annotations.Mojo;
 import org.apache.maven.plugins.annotations.Parameter;
 import org.apache.maven.project.MavenProject;
-import org.apache.maven.shared.utils.io.FileUtils;
+import org.apache.commons.io.FileUtils;
 import org.eclipse.aether.RepositorySystem;
 import org.eclipse.aether.RepositorySystemSession;
 /* and on for maven resolver */
@@ -254,7 +254,7 @@ public class CreateBarMojo extends AbstractMojo {
 	/**
 	 * The Maven PluginManager Object
 	 */
-	@Component
+	@Inject
 	protected BuildPluginManager buildPluginManager;
 
 	/**
@@ -267,7 +267,7 @@ public class CreateBarMojo extends AbstractMojo {
 	 * The entry point to Maven Artifact Resolver, i.e. the component doing all the
 	 * work.
 	 */
-	@Component
+	@Inject
 	private RepositorySystem repoSystem;
 
 	/**
@@ -631,7 +631,7 @@ public class CreateBarMojo extends AbstractMojo {
 					getLog().info("Copy java resources:" + javaResource);
 					getLog().info("Copy java resources to:" + tmpDir + sep + "jar" + sep + javaProject);
 					// add /src/main/resources
-					FileUtils.copyDirectoryStructure(new File(javaResource), new File(tmpDir + sep + "jar" + sep + javaProject));
+					FileUtils.copyDirectory(new File(javaResource), new File(tmpDir + sep + "jar" + sep + javaProject));
 				}
 			}
 			// pack java projects to /tmp/jar
