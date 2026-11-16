@@ -1,7 +1,7 @@
 # About 
 This plugin can be used to build IBM App Connect Enterprise projects. Result is typically a bar file which can be deployed to an IBM Integration Server.
 The project supports two build modes: 'mqsicreatebar' or 'ibmint'. Details see the section "How to use the plugin". 
-The current version of the plugin was tested with IBM App Connect Enterprise 12.0.6.  
+The current version of the plugin was tested with IBM App Connect Enterprise 13.0.9.  
     
 **Important**: the code is provided in 'good faith' and AS-IS. There is no warranty or further service implied or committed. Any supplied sample code is not supported via IBM product service channels.
 Feel free to fork the code and do your own adjustments. Of course contributions are always welcome (e.g. via merge requests). 
@@ -111,7 +111,7 @@ following use cases were tested with ibmint:
 # What you should know and Lessons Learned 
 * following [Readme](LinuxSetup.md) explains how to setup a Jenkin build job with the ace-maven-plugin on Linux
 * If you use mqsicreatebar on RHEL you have to install further packages. Follow the instructions here: https://www.ibm.com/support/pages/node/6823669
-* because of historical reasons the plugin itself supports further build modes like ace-par, ace-classloader and ace-src. However those build modes were NOT tested in the current release. However they will likely work.     
+* because of historical reasons the plugin itself supports further build modes like ace-par, ace-classloader and ace-src. However those build modes were NOT tested in the current release - but they will likely work. 
 * for ibmint the ace-maven-plugin performs for ibmint the following additional steps to ensure a proper build: 
 	* to scan the project for dependent Java projects. If found:  
 		* add the java project to the build (via additional --project entry) 
