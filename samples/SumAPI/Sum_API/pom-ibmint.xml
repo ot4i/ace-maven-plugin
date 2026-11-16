@@ -7,6 +7,17 @@
 	<packaging>ace-bar</packaging>
 	<name>${project.artifactId}</name>
 
+	<properties>
+		<!-- 
+		required for maven-install-plugin > 3.x 
+		otherwise the custom package as "ace-bar" will fail 
+		see also: 
+		https://maven.apache.org/plugins/maven-install-plugin/install-mojo.html#allowIncompleteProjects
+		--> 
+		<allowIncompleteProjects>true</allowIncompleteProjects>
+	</properties>
+
+
 	<build>
 		<defaultGoal>package</defaultGoal>
 		<resources>
