@@ -35,7 +35,7 @@
 		<dependency>
 			<groupId>org.codehaus.plexus</groupId>
 			<artifactId>plexus-utils</artifactId>
-			<version>3.3.1</version><!-- latest version 3.4.1 by 31/03/2022; old: 2.0.6; using 3.3.1 because of  compatibility reasons  -->
+			<version>3.6.1</version><!-- latest version 3.4.1 by 31/03/2022; old: 2.0.6; using 3.3.1 because of  compatibility reasons  -->
 		</dependency>
 		<dependency>
 			<groupId>org.apache.ant</groupId>
