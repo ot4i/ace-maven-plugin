@@ -102,6 +102,19 @@ following use cases were tested with ibmint:
 * Policy Projects 
 
 
+### Policy projects and BAR overrides
+
+ACE does not support `mqsiapplybaroverride` for policy projects. The plugin
+enables overrides by default, so set the following option in the plugin's
+`<configuration>` in the policy project's POM:
+
+```xml
+<applyBarOverride>false</applyBarOverride>
+```
+
+See the [policy project sample](samples/SumAPI/PolicyProject/pom-ibmint.xml).
+If other modules need overrides, keep this setting local to the policy project.
+
 # What you should know and Lessons Learned 
 * following [Readme](LinuxSetup.md) explains how to setup a Jenkin build job with the ace-maven-plugin on Linux
 * If you use mqsicreatebar on RHEL you have to install further packages. Follow the instructions here: https://www.ibm.com/support/pages/node/6823669
